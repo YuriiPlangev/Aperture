@@ -1,0 +1,27 @@
+.specialization {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 20px;
+    padding: 30px;
+    height: 600px;
+    max-width: 575px;
+    align-items: flex-start;
+    &:hover {
+       scale: 1.03;
+       transition: all 0.3s ease-in-out;
+    }
+    &__button {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        background: transparent;
+        border: 2px solid white;
+        border-radius: 18px;
+        padding: 10px 20px;
+        width: auto;
+        color: white;
+        cursor: pointer;
+        
+    };
+}

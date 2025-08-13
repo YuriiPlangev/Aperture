@@ -1,0 +1,15 @@
+.photoInfo {
+    display: flex;
+    position: absolute;
+    bottom: 45px;
+    right: 40px;
+    &__list {
+        display: flex;
+        gap: 15px;
+        &__item {
+            display: flex;
+            gap: 5px;
+        }
+    }
+
+}

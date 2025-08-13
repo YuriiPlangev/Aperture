@@ -1,0 +1,16 @@
+.star {
+    position: relative;
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-bottom: 40px;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        max-width: 300px;
+        padding-top: 33vh;
+        margin-right: 60px;
+    }
+}

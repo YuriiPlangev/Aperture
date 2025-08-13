@@ -1,0 +1,18 @@
+.monsteraLeafs {
+     position: relative;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    &__content {
+        position: absolute;
+        transform: translate(-50%, 50%);
+        top: 45%;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        max-width: 300px;
+        margin-right: 60px;
+    }
+}

@@ -1,0 +1,18 @@
+.sunset {
+    position: relative;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-bottom: 40px;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        transform: translate(-50%, 50%);
+        top: 40%;
+        right: 0;
+        max-width: 300px;
+    }
+}
